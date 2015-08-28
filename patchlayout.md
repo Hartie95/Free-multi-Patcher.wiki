@@ -38,6 +38,6 @@ typedef struct patchStruct
     u32     startAddressGlobal;
     u32     searchAreaSize;
     u32     numberOfReplacements;
-    char binaryData[];
+    u8      binaryData[];
 } binPatch;
 ```
