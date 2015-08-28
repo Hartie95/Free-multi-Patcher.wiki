@@ -22,13 +22,13 @@ typedef struct nandTypesStruct
 
 typedef struct patchStruct
 {
-    u8   version;
-    u32   patchNameSize;
-    u32   descriptionSize;
-    u32   processNameSize;
-    u32   originalcodeSize;
-    u32   patchcodeSize;
-    u32   processType;
+    u8      version;
+    u32     patchNameSize;
+    u32     descriptionSize;
+    u32     processNameSize;
+    u32     originalcodeSize;
+    u32     patchcodeSize;
+    u32     processType;
     u32     minKernelVersion;
     u32     maxKernelVersion;
     regions regionsSupported;
