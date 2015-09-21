@@ -34,3 +34,13 @@ typedef struct patchStruct
     char binaryData[];
 } binPatch;
 ```
+### searchAreaSize     
+* 0 overwrite all apearences
+
+### patchOffset
+* strings offset between each character
+* code offset where to patch based on 
+
+### processType
+* 0 -> ARM9
+* 1 -> ARM11
