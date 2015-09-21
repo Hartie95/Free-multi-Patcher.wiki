@@ -52,3 +52,11 @@ typedef struct patchStruct
 ### processType
 * 0 -> ARM9
 * 1 -> ARM11
+
+### binaryData
+The binary data include the following informations in this order:
+* patch name
+* patch description
+* processname
+* originalCode or originalString
+* patchCode or patchString
