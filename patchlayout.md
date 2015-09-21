@@ -1,5 +1,12 @@
 ##Version 0
 ### Not final
+used types:
+* [[kernelVersion|kernelVersion]]
+* [[firmwareVersion|firmwareVersion]]
+* [[regions|regions]]
+* [[devices|devices]]
+* [[nands|nands]]
+
 ```C
 //Australia is not used, instead it uses European region
 typedef struct regionsStruct
