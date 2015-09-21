@@ -24,7 +24,7 @@ typedef struct nandTypesStruct
 
 typedef struct patchStruct
 {
-    u8    version;              //0 for development, 1 after first release
+    u32    version;              //0 for development, 1 after first release
     u32   patchSize;
     u32   patchNameSize;
     u32   descriptionSize;
@@ -36,9 +36,10 @@ typedef struct patchStruct
     kernelVersion       maxKernelVersion;
     firmwareVersion     minFirmwareVersion;
     firmwareVersion     maxFirmwareVersion;
+    devices supportedDevices;
     regions regionsSupported;
     nands   nandCompability;
-    u8      patchType;          //0->search code, 1->overwrite code, 2->search String, 3->overwrite string
+    u32     patchType;          //0->search code, 1->overwrite code, 2->search String, 3->overwrite string
     u32     startAddressProcess;
     u32     startAddressGlobal;
     u32     searchAreaSize;     //0 overwrite all apearences
