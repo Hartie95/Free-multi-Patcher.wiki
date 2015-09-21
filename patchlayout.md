@@ -25,7 +25,7 @@ typedef struct patchStruct
     devices devicesSupported;
     regions regionsSupported;
     nands   nandCompability;
-    u32     patchType;          //0->search code, 1->overwrite code, 2->search String, 3->overwrite string
+    u32     patchType;
     u32     startAddressProcess;
     u32     startAddressGlobal;
     u32     searchAreaSize;     //0 overwrite all apearences
@@ -35,11 +35,19 @@ typedef struct patchStruct
 } binPatch;
 ```
 ### searchAreaSize     
-* 0 overwrite all apearences
+* 0 -> overwrite all apearences
+
+### patchType
+* 0 -> findAndReplaceCode
+* 1 -> replaceCodeAt
+* 2 -> usePointerAndReplaceCode
+* 3 -> findAndReplaceString
+* 4 -> replaceStringAt
+* 5 -> usePointerAndReplaceString 
 
 ### patchOffset
-* strings offset between each character
-* code offset where to patch based on 
+* strings -> offset between each character
+* code    -> offset where to patch based on the target address
 
 ### processType
 * 0 -> ARM9
