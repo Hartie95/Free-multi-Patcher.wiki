@@ -12,6 +12,7 @@ typedef struct patchCollectionStruct
     kernelVersion     maxKernelVersion;
     firmwareVersion   minFirmwareVersion;
     firmwareVersion   maxFirmwareVersion;
+    devices devicesSupported;
     regions regionsSupported;
     nands   nandCompability;
     char    binaryData[];
